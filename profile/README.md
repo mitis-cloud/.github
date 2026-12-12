@@ -1,36 +1,30 @@
-<div align="center">
-  <img src="marchio.svg" width="88" alt="">
-  <h1>mitis</h1>
-  <p><b>We cut cloud spend and fix the infrastructure your software runs on.</b><br>
-  <sub>Riduciamo la spesa cloud e sistemiamo l'infrastruttura su cui gira il tuo software.</sub></p>
-  <p><a href="https://mitis.dev">mitis.dev</a></p>
-</div>
+<a href="https://mitis.dev/en/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
+    <img src="banner-light.png" width="100%" alt="mitis — Your cloud, only lighter.">
+  </picture>
+</a>
 
-A studio of cloud engineers for software companies on AWS, Google Cloud and
-Azure. Three services: cloud cost reduction, Kubernetes platforms, release
-automation. Free initial analysis, then a fixed price agreed in writing, and
-every line of code in the client's repositories from the first commit.
+<p align="center">
+  <a href="https://mitis.dev/en/services/">Services</a> ·
+  <a href="https://mitis.dev/en/results/">Results</a> ·
+  <a href="https://mitis.dev/en/about/">Our team</a> ·
+  <a href="https://mitis.dev/">Italiano</a>
+</p>
 
-```console
-$ man mitis
+We're a team of cloud engineers in Italy. We help software teams cut their AWS, Google Cloud and Azure bills, run Kubernetes and automate releases. The code lives in your repositories from the first commit.
 
-MITIS(7)                        Manual                         MITIS(7)
+## Open source
 
-NAME
-       mitis — from the Latin: mild, calm, unruffled.
+| Project | What it does |
+| --- | --- |
+| [Understudy](https://github.com/mitis-cloud/understudy) | Starts a stand-in pod before Kubernetes evicts a single replica. |
+| [Helm charts](https://github.com/mitis-cloud/charts) | Describe each service in one file and promote releases across environments. |
+| [Terraform for Scaleway](https://mitis.dev/en/open-source/#terraform) | Builds private networks, gateways, Kapsule clusters and VPN access with six independent modules. |
+| [AWS SSO for DBeaver](https://github.com/mitis-cloud/dbeaver-aws-sso) | Connects DBeaver Community to RDS using your AWS sign-in. |
 
-DESCRIPTION
-       Said of climates, of temperaments and — around here — of
-       infrastructure. Exactly what you want from yours.
+During a real spot interruption on EKS, a service running one replica with Understudy lost **1 request out of 764**. [See the test results](https://github.com/mitis-cloud/understudy#results).
 
-SEE ALSO
-       boring(1), predictable(1), quiet(8)
-```
+*Mitis* is Latin for calm. That's how we like our infrastructure.
 
-**The proof, in public** — [Understudy](https://github.com/mitis-cloud/understudy):
-a Kubernetes operator (Apache 2.0) for high availability of single-replica
-workloads. In a real spot interruption, measured on EKS: 1 request lost out
-of 764 — less than an ordinary rolling update.
-
-**Let's talk**: half an hour on a call with an engineer.
-[mitis.dev](https://mitis.dev)
+[Talk to an engineer](https://mitis.dev/en/contact/) · [Il tuo cloud, più leggero.](https://mitis.dev/)
